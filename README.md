@@ -226,6 +226,7 @@ Testing is an essential element of a DevSecOps program because it helps to prepa
 * [RIPS](http://rips-scanner.sourceforge.net/)
 * [ShiftLeft Scan](https://slscan.io)
 * [Snyk](https://snyk.io)
+* [Soloknuckle](https://github.com/z99wE/soloknuckle) - Open-source CLI and MCP server for production hygiene checks (secrets, forbidden patterns, lint/typecheck/tests, accessibility).
 * [SourceClear](https://www.sourceclear.com)
 
 
