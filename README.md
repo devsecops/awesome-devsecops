@@ -198,6 +198,7 @@ This list of tools provide the capabilities necessary for finding security anoma
 ## Testing
 Testing is an essential element of a DevSecOps program because it helps to prepare teams for Rugged operations and to determine security defects before they can be exploited.
 
+* [AuthWarden](https://github.com/manhnv-vnext/authwarden) - Zero-dependency static scanner that inventories API routes in Next.js, Express, Fastify, FastAPI, Flask, ASP.NET Core and Spring projects and flags those without authentication, with SARIF output and a GitHub Action.
 * [Brakeman](http://brakemanscanner.org)
 * [Checkov](https://github.com/bridgecrewio/checkov/)
 * [Chef Inspec](https://github.com/chef/inspec)
