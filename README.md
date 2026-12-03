@@ -180,6 +180,7 @@ Automation platforms have an advantage of providing for scripted remediation whe
 * [OWASP Glue](https://github.com/OWASP/glue)
 * [StackStorm](https://github.com/StackStorm/st2)
 * [Insider CLI](https://github.com/insidersec/insider)
+* [Vestige](https://github.com/samvallad33/vestige) - Local-first Rust guardrail and signed audit log for AI coding agents, plus an offline GitHub Action (`proof-carrying-pr-action`) that blocks pull requests without verified in-toto/DSSE test proofs.
 
 ## Hunting
 This list of tools provide the capabilities necessary for finding security anomalies and identifying rules that should be automated and extended to support scale demands.
