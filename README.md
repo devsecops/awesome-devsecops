@@ -242,6 +242,7 @@ There are many sources for Threat Intelligence in the world.  Some of these come
 
 * [Alien Vault OTX](https://otx.alienvault.com/)
 * [Critical Stack](https://intel.criticalstack.com)
+* [GitHub Advisories GHSA Security MCP](https://github.com/theluckystrike/github-advisories-ghsa-security-mcp)
 * [IBM X-Force](https://exchange.xforce.ibmcloud.com)
 * [IntelMQ Feeds](https://github.com/certtools/intelmq-feeds-documentation)
 * [OpenTPX](https://www.opentpx.org)
