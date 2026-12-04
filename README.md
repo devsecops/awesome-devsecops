@@ -97,6 +97,7 @@ DevSecOps requires an appetite for learning and agility to quickly acquire new s
 ## Labs
 Labs are hands-on learning opportunities to grow your skills in Dev, Sec, and Ops.  All skills are useful and need to be grown so that you can have the empathy, knowledge and trade to operate DevSecOps style.
 
+* [AppSec.training](https://appsec.training) (free introductory module)
 * [DevSecOps Bootcamp](https://github.com/devsecops/bootcamp)
 * [Exercism](http://exercism.io/)
 * [Infoseclabs](http://www.infoseclabs.net)
