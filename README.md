@@ -207,6 +207,7 @@ Testing is an essential element of a DevSecOps program because it helps to prepa
 * [Deepfence ThreatMapper](https://github.com/deepfence/ThreatMapper)
 * [Gauntlt](http://gauntlt.org/)
 * [Hakiri](https://hakiri.io)
+* [OLEG x402 & FORED.ID Security Audits](https://x402.fored.id/) - 90 pay-per-call DevSecOps, TLS/DNS, HTTP headers, Dockerfile/K8s/Terraform & OSV CVE audit APIs over x402 Base USDC (173 MCP tools, 13+ FiatDock services) plus instant website audit at [fored.id/audit](https://fored.id/audit).
 * [HusckyCI](https://github.com/globocom/huskyci)
 * [Infer](http://fbinfer.com/)
 * [IronWASP](https://ironwasp.org/)
