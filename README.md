@@ -198,6 +198,7 @@ This list of tools provide the capabilities necessary for finding security anoma
 ## Testing
 Testing is an essential element of a DevSecOps program because it helps to prepare teams for Rugged operations and to determine security defects before they can be exploited.
 
+* [OLEG x402 Security & DevSecOps Audit APIs](https://x402.fored.id) - 196 deterministic HTTP/MCP security audit endpoints (DNS/TLS, CSP/CORS, Dockerfile CIS, K8s PSS/RBAC, Terraform IAM, GitHub Actions, SBOM/OSV, OpenAPI) with free samples, x402 Base USDC pay-per-call, and manual audits at [fored.id/audit](https://fored.id/audit).
 * [Brakeman](http://brakemanscanner.org)
 * [Checkov](https://github.com/bridgecrewio/checkov/)
 * [Chef Inspec](https://github.com/chef/inspec)
