@@ -202,6 +202,7 @@ Testing is an essential element of a DevSecOps program because it helps to prepa
 * [Checkov](https://github.com/bridgecrewio/checkov/)
 * [Chef Inspec](https://github.com/chef/inspec)
 * [Contrast Security](https://www.contrastsecurity.com)
+* [CRAGuard SBOM MCP](https://github.com/toxicdreamsnederland/craguard-sbom-mcp)
 * [Cohesion](https://secapps.com/cohesion)
 * [David](https://david-dm.org/)
 * [Deepfence ThreatMapper](https://github.com/deepfence/ThreatMapper)
