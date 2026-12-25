@@ -49,7 +49,7 @@ While we're not into the paper-way of doing things, sharing sound advice and goo
 * [A practical guide to build DAST with OWASP Zap](https://github.com/Soluto/owasp-zap-glue-ci-images)
 * [Introduction to security testing and tools](https://www.omerlh.info/2018/10/04/write-good-code-with-security-tests/)
 * [DevSecOps Hub](https://snyk.io/devsecops/)
-
+* [CyberInsights Open-Source Security Checklists](https://github.com/virdiharry12/cyberinsights-security-checklists)
 
 ## Presentations
 Many talks are now targeting the change of adding Security into the DevOps environment.  We've added some of the most notable ones here.    
