@@ -199,6 +199,7 @@ This list of tools provide the capabilities necessary for finding security anoma
 Testing is an essential element of a DevSecOps program because it helps to prepare teams for Rugged operations and to determine security defects before they can be exploited.
 
 * [Brakeman](http://brakemanscanner.org)
+* [CRAComply](https://github.com/cracomply-eu/cracomply) - Client-side EU Cyber Resilience Act (CRA) CycloneDX 1.6 SBOM generator and OSV.dev + CISA KEV vulnerability scanner
 * [Checkov](https://github.com/bridgecrewio/checkov/)
 * [Chef Inspec](https://github.com/chef/inspec)
 * [Contrast Security](https://www.contrastsecurity.com)
