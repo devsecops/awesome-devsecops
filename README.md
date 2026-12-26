@@ -180,7 +180,7 @@ Automation platforms have an advantage of providing for scripted remediation whe
 * [OWASP Glue](https://github.com/OWASP/glue)
 * [StackStorm](https://github.com/StackStorm/st2)
 * [Insider CLI](https://github.com/insidersec/insider)
-* [zero-egress-compliance-gate](https://github.com/Liebreich-dev/zero-egress-compliance-gate) - MIT-licensed offline CI/CD compliance gate for EU DORA, NIS2, ISO 27001, GDPR PII, and secret scanning with zero external data egress.
+* [zero-egress-compliance-gate](https://github.com/Liebreich-Software/zero-egress-compliance-gate) - MIT-licensed offline CI/CD compliance gate for EU DORA, NIS2, ISO 27001, GDPR PII, and secret scanning with zero external data egress.
 
 ## Hunting
 This list of tools provide the capabilities necessary for finding security anomalies and identifying rules that should be automated and extended to support scale demands.
