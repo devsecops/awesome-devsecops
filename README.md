@@ -180,6 +180,7 @@ Automation platforms have an advantage of providing for scripted remediation whe
 * [OWASP Glue](https://github.com/OWASP/glue)
 * [StackStorm](https://github.com/StackStorm/st2)
 * [Insider CLI](https://github.com/insidersec/insider)
+* [SlateRule](https://slaterule.com) - Automated pre-ship web compliance & security verification (DMARC, HTTP headers, PCI 6.4.3 SRI, EU EAA, CRA SBOM) with [12 stack blueprints](https://slaterule.com/stacks) and a free MCP server.
 
 ## Hunting
 This list of tools provide the capabilities necessary for finding security anomalies and identifying rules that should be automated and extended to support scale demands.
