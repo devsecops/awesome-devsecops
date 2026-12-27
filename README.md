@@ -227,6 +227,7 @@ Testing is an essential element of a DevSecOps program because it helps to prepa
 * [ShiftLeft Scan](https://slscan.io)
 * [Snyk](https://snyk.io)
 * [SourceClear](https://www.sourceclear.com)
+* [ToolShield Audit](https://github.com/lazarus426666/toolshield-audit) (P) - Zero-dependency MCP and agent-config security scanner with 26 deterministic rules for tool poisoning, prompt injection, and SSRF; CLI, MCP server, SARIF output, and GitHub Action.
 
 
 ## Alerting
