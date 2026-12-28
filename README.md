@@ -180,6 +180,7 @@ Automation platforms have an advantage of providing for scripted remediation whe
 * [OWASP Glue](https://github.com/OWASP/glue)
 * [StackStorm](https://github.com/StackStorm/st2)
 * [Insider CLI](https://github.com/insidersec/insider)
+* [Hadj Studio Security Auditor & Sovereign Compliance OS](https://hadjsaidaissa8-ctrl.github.io/hadj-studio-automation-kit/) - Self-hosted air-gapped compliance stacks (PostgreSQL 16 WORM audit chains, FORCE RLS ethical walls, mTLS/TLS 1.3) and Remote MCP workflow security auditor (`https://apify.com/hadj_studio/n8n-workflow-json-auditor`).
 
 ## Hunting
 This list of tools provide the capabilities necessary for finding security anomalies and identifying rules that should be automated and extended to support scale demands.
