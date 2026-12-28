@@ -212,6 +212,7 @@ Testing is an essential element of a DevSecOps program because it helps to prepa
 * [IronWASP](https://ironwasp.org/)
 * [kube-bench](https://github.com/aquasecurity/kube-bench)
 * [Lynis](https://cisofy.com/lynis/)
+* [MCP Agent Security Audit](https://github.com/NeuramanceHQ/mcp-agent-security-audit) - Zero-dependency GitHub Action with a 0-import Wasm64 policy kernel auditing MCP configs and agent instructions for tool poisoning, secret leaks, and unsafe execution (SARIF 2.1.0).
 * [microscanner](https://github.com/aquasecurity/microscanner)
 * [Node Security Platform](https://nodesecurity.io/)
 * [npm-check](https://www.npmjs.com/package/npm-check)
@@ -223,6 +224,7 @@ Testing is an essential element of a DevSecOps program because it helps to prepa
 * [Progpilot](https://github.com/designsecurity/progpilot)
 * [PureSec (Serverless Security)](https://www.puresec.io/)
 * [RetireJS](https://github.com/RetireJS/retire.js)
+* [SBOM CVE Policy Action](https://github.com/NeuramanceHQ/sbom-cve-policy-action) - Zero-dependency GitHub Action with a 0-import Wasm64 policy kernel for CycloneDX/SPDX SBOM, OSV CVE, and SPDX license CI gating (SARIF 2.1.0).
 * [RIPS](http://rips-scanner.sourceforge.net/)
 * [ShiftLeft Scan](https://slscan.io)
 * [Snyk](https://snyk.io)
