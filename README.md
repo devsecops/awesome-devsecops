@@ -180,6 +180,7 @@ Automation platforms have an advantage of providing for scripted remediation whe
 * [OWASP Glue](https://github.com/OWASP/glue)
 * [StackStorm](https://github.com/StackStorm/st2)
 * [Insider CLI](https://github.com/insidersec/insider)
+* [accessledger-cli](https://github.com/gavin1995hitchen-eng/accessledger-cli) - Zero-dependency, read-only Python CLI, GitHub Action, and MCP server normalizing GitHub, AWS IAM, Google Workspace, and Slack exports into SHA-256 verified access review bundles (MIT; optional commercial web app (P) [AccessLedger](https://accessledger.cojenapps.workers.dev))
 
 ## Hunting
 This list of tools provide the capabilities necessary for finding security anomalies and identifying rules that should be automated and extended to support scale demands.
