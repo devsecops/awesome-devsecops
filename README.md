@@ -213,6 +213,7 @@ Testing is an essential element of a DevSecOps program because it helps to prepa
 * [kube-bench](https://github.com/aquasecurity/kube-bench)
 * [Lynis](https://cisofy.com/lynis/)
 * [microscanner](https://github.com/aquasecurity/microscanner)
+* [PR Guard AI](https://github.com/Arun-LLC/pr-guard-ai)
 * [Node Security Platform](https://nodesecurity.io/)
 * [npm-check](https://www.npmjs.com/package/npm-check)
 * [npm-outdated](https://docs.npmjs.com/cli/outdated)
